@@ -1,0 +1,4 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">微信自动接听</string>
+    <string name="accessibility_service_description">此服务用于自动接听微信语音和视频通话，帮助老年人更方便地使用微信。需要您手动开启才能使用。</string>
+</resources>
